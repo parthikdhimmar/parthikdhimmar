@@ -1,129 +1,305 @@
 
 <!-- ============================= -->
-<!--          INTRO SECTION        -->
+<!--           PROFILE HEADER      -->
 <!-- ============================= -->
 
 <h1 align="center">Hi, I'm Parthik Dhimmar 👋</h1>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2800&pause=1200&color=E6B84A&center=true&vCenter=true&repeat=true&width=800&height=60&lines=Welcome+to+My+GitHub+Profile!;Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+    src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
     alt="Typing Animation"
   />
 </p>
 
+<h3 align="center">
+  Junior Software Developer | Frontend & UI | .NET Backend | Android
+</h3>
+
 <p align="center">
   <b>BCA Graduate</b>
   &nbsp; • &nbsp;
-  <b>Junior Software Developer</b>
+  <b>5 Months Internship Experience</b>
   &nbsp; • &nbsp;
-  <b>.NET / C# Backend Intern</b>
+  <b>Open to Entry-Level Opportunities</b>
 </p>
 
 <p align="center">
-  Interested in building modern web interfaces, developing REST APIs,
-  and creating Android applications.
+  Interested in building responsive web interfaces, developing REST APIs
+  with ASP.NET Core, and creating Android applications using Java.
+  <br>
+  I enjoy learning new technologies and building practical applications.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OPEN_TO_WORK-D4AF37?style=for-the-badge&logo=handshake&logoColor=black" alt="Open to Work" />
-  <img src="https://img.shields.io/badge/5_MONTHS-INTERNSHIP-252525?style=for-the-badge&logoColor=white" alt="5 Months Internship" />
-  <img src="https://img.shields.io/badge/ALWAYS-LEARNING-D4AF37?style=for-the-badge&logoColor=black" alt="Always Learning" />
+  <img
+    src="https://img.shields.io/badge/Frontend_%26_UI-Development-FFD700?style=for-the-badge&logoColor=black"
+    alt="Frontend and UI"
+  />
+  <img
+    src="https://img.shields.io/badge/.NET-Backend-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+    alt=".NET Backend"
+  />
+  <img
+    src="https://img.shields.io/badge/Android-Java-3DDC84?style=for-the-badge&logo=android&logoColor=white"
+    alt="Android Development"
+  />
+  <img
+    src="https://img.shields.io/badge/Open_to-Work-00A98F?style=for-the-badge"
+    alt="Open to Work"
+  />
 </p>
 
 <br>
-
----
-
-<!-- ============================= -->
-<!--           ABOUT ME            -->
-<!-- ============================= -->
-
-<h2 align="center">👨‍💻 About Me</h2>
-
-- 🎓 BCA Graduate.
-- 💼 Completed a 5-month internship in .NET / C# Backend Development.
-- 🎨 Interested in Frontend Development and Modern UI Design.
-- ⚙️ Working with ASP.NET Core Web API and REST APIs.
-- 📱 Experienced in building Android applications using Java.
-- 🌱 Continuously learning new technologies and improving my development skills.
-- 🤝 Open to Junior Software Developer opportunities.
-
-<br>
-
----
+<hr>
 
 <!-- ============================= -->
-<!--          TECH STACK           -->
+<!--       TECHNOLOGIES & TOOLS    -->
 <!-- ============================= -->
 
 <h2 align="center">🛠️ Technologies & Tools</h2>
 
-<h3 align="center">Programming Languages</h3>
+<br>
+
+<!-- Programming and Backend -->
+
+<h3 align="center">Programming Languages & Web Technologies</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,cs,js&theme=dark" alt="Java, C#, JavaScript" />
-</p>
-
-<h3 align="center">Frontend & UI Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs&theme=dark" alt="HTML, CSS, React, Next.js" />
-</p>
-
-<h3 align="center">Backend Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" alt="Dotnet" />
+  <img
+    src="https://skillicons.dev/icons?i=cs&theme=dark"
+    width="50"
+    height="50"
+    title="C#"
+    alt="C#"
+  />
   &nbsp;
-  <img src="https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core Web API" />
-  <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/REST_APIs-0078D4?style=for-the-badge" alt="REST APIs" />
-</p>
-
-<h3 align="center">Android Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,androidstudio&theme=dark" alt="Java and Android Studio" />
+  <img
+    src="https://skillicons.dev/icons?i=dotnet&theme=dark"
+    width="50"
+    height="50"
+    title="ASP.NET Core"
+    alt="ASP.NET Core"
+  />
   &nbsp;
-  <img src="https://img.shields.io/badge/XML-0060A8?style=for-the-badge&logo=xml&logoColor=white" alt="XML" />
-</p>
-
-<h3 align="center">Databases & Backend Services</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=sqlite,firebase,supabase&theme=dark" alt="SQLite, Firebase and Supabase" />
+  <img
+    src="https://skillicons.dev/icons?i=java&theme=dark"
+    width="50"
+    height="50"
+    title="Java"
+    alt="Java"
+  />
   &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="SQL Server" />
-</p>
-
-<h3 align="center">API Testing & Development Tools</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postman,git,github,visualstudio,vscode&theme=dark" alt="Postman, Git, GitHub, Visual Studio and VS Code" />
+  <img
+    src="https://skillicons.dev/icons?i=html&theme=dark"
+    width="50"
+    height="50"
+    title="HTML5"
+    alt="HTML5"
+  />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="48" height="48" alt="Swagger" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Google_Antigravity-252525?style=for-the-badge" alt="Google Antigravity" />
-  <img src="https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="MS Excel" />
-  <img src="https://img.shields.io/badge/AI_Assisted_Development-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI-Assisted Development" />
-</p>
-
-<h3 align="center">Cloud & Deployment Platforms</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel&theme=dark" alt="Vercel" />
+  <img
+    src="https://skillicons.dev/icons?i=css&theme=dark"
+    width="50"
+    height="50"
+    title="CSS3"
+    alt="CSS3"
+  />
   &nbsp;
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render" />
+  <img
+    src="https://skillicons.dev/icons?i=js&theme=dark"
+    width="50"
+    height="50"
+    title="JavaScript"
+    alt="JavaScript"
+  />
   &nbsp;
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img
+    src="https://skillicons.dev/icons?i=react&theme=dark"
+    width="50"
+    height="50"
+    title="React.js"
+    alt="React.js"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=nextjs&theme=dark"
+    width="50"
+    height="50"
+    title="Next.js"
+    alt="Next.js"
+  />
 </p>
 
 <br>
 
----
+<!-- Databases and API Technologies -->
+
+<h3 align="center">Databases & API Technologies</h3>
+
+<p align="center">
+  <img
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+    width="50"
+    height="50"
+    title="Microsoft SQL Server"
+    alt="SQL Server"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=firebase&theme=dark"
+    width="50"
+    height="50"
+    title="Firebase"
+    alt="Firebase"
+  />
+  &nbsp;
+  <img
+    src="https://cdn.simpleicons.org/supabase/3FCF8E"
+    width="50"
+    height="50"
+    title="Supabase"
+    alt="Supabase"
+  />
+  &nbsp;
+  <img
+    src="https://cdn.simpleicons.org/swagger/85EA2D"
+    width="50"
+    height="50"
+    title="Swagger API Documentation"
+    alt="Swagger"
+  />
+  &nbsp;
+  <img
+    src="https://cdn.simpleicons.org/openapiinitiative/6BA539"
+    width="50"
+    height="50"
+    title="REST API Development"
+    alt="REST APIs"
+  />
+</p>
+
+<br>
+
+<!-- Development Tools -->
+
+<h3 align="center">Development Tools</h3>
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=visualstudio&theme=dark"
+    width="50"
+    height="50"
+    title="Visual Studio"
+    alt="Visual Studio"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=vscode&theme=dark"
+    width="50"
+    height="50"
+    title="Visual Studio Code"
+    alt="VS Code"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=postman&theme=dark"
+    width="50"
+    height="50"
+    title="Postman"
+    alt="Postman"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=git&theme=dark"
+    width="50"
+    height="50"
+    title="Git"
+    alt="Git"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=github&theme=dark"
+    width="50"
+    height="50"
+    title="GitHub"
+    alt="GitHub"
+  />
+  &nbsp;
+  <img
+    src="https://skillicons.dev/icons?i=androidstudio&theme=dark"
+    width="50"
+    height="50"
+    title="Android Studio"
+    alt="Android Studio"
+  />
+</p>
+
+<br>
+
+<!-- Additional Skills -->
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/SQLite-Database-003B57?style=for-the-badge&logo=sqlite&logoColor=white"
+    alt="SQLite"
+  />
+  <img
+    src="https://img.shields.io/badge/EF_Core-ORM-512BD4?style=for-the-badge"
+    alt="Entity Framework Core"
+  />
+  <img
+    src="https://img.shields.io/badge/Google-Antigravity-4285F4?style=for-the-badge"
+    alt="Google Antigravity"
+  />
+  <img
+    src="https://img.shields.io/badge/MS_Excel-Basic-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"
+    alt="MS Excel"
+  />
+  <img
+    src="https://img.shields.io/badge/AI_Assisted-Development-7C3AED?style=for-the-badge"
+    alt="AI-Assisted Development"
+  />
+</p>
+
+<br>
+
+<!-- Deployment -->
+
+<h3 align="center">Deployment Platforms</h3>
+
+<p align="center">
+  <img
+    src="https://cdn.simpleicons.org/vercel/FFFFFF"
+    width="50"
+    height="50"
+    title="Vercel"
+    alt="Vercel"
+  />
+  &nbsp;&nbsp;
+  <img
+    src="https://cdn.simpleicons.org/render/46E3B7"
+    width="50"
+    height="50"
+    title="Render"
+    alt="Render"
+  />
+  &nbsp;&nbsp;
+  <img
+    src="https://cdn.simpleicons.org/railway/FFFFFF"
+    width="50"
+    height="50"
+    title="Railway"
+    alt="Railway"
+  />
+</p>
+
+<p align="center">
+  Vercel &nbsp; • &nbsp; Render &nbsp; • &nbsp; Railway
+</p>
+
+<br>
+<hr>
 
 <!-- ============================= -->
 <!--       INTERNSHIP EXPERIENCE   -->
@@ -131,68 +307,60 @@
 
 <h2 align="center">💼 Internship Experience</h2>
 
-<h3>Backend Developer Intern (.NET / C#)</h3>
+### Backend Developer Intern (.NET / C#)
 
-**Technoheaven Consultancy Pvt. Ltd.**  
+**Technoheaven Consultancy Pvt. Ltd.**
+
 Bilimora, Gujarat, India
 
 **June 19, 2026 – November 19, 2026 | 5 Months**
 
-- Worked on backend development using C# and ASP.NET Core.
-- Developed REST APIs and implemented CRUD operations.
-- Integrated databases with backend applications.
-- Worked on debugging and improving API functionality.
+- Worked with C# and ASP.NET Core Web API for backend development.
+- Developed REST API endpoints and CRUD operations.
+- Worked with database integration and debugging.
 
 <br>
-
----
+<hr>
 
 <!-- ============================= -->
-<!--         FEATURED PROJECTS     -->
+<!--          FEATURED PROJECTS    -->
 <!-- ============================= -->
 
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  Some of my web and Android applications.
+  Selected web and Android applications I have built.
 </p>
 
 ### 1. FLEX – Full-Stack E-Commerce Marketplace
 
-**Technologies:** Next.js | JavaScript | CSS | C# | ASP.NET Core Web API | SQLite | EF Core
+**Technologies:** Next.js | JavaScript | C# | ASP.NET Core Web API | SQLite | EF Core
 
-A marketplace with three integrated applications for Customers, Sellers, and Admins.
+A multi-role marketplace with separate Customer, Seller, and Admin applications.
 
-- Customer shopping, product search, filters, cart and wishlist.
+**Key Features:**
+- Product browsing, search, filters, cart, and wishlist.
+- Seller product, inventory, and order management.
+- Admin dashboard, analytics, and reports.
 - Simulated checkout and order tracking.
-- Seller product and inventory management.
-- Admin dashboard, analytics and financial reports.
 
-<p>
-  <a href="https://github.com/parthikdhimmar/FLEX">
-    <img src="https://img.shields.io/badge/View_Repository-D4AF37?style=for-the-badge&logo=github&logoColor=black" alt="FLEX Repository" />
-  </a>
-</p>
+[View FLEX Repository](https://github.com/parthikdhimmar/FLEX)
 
 ---
 
 ### 2. RasoiCraft – Recipe & Chef Community Platform
 
-**Technologies:** Next.js | JavaScript | CSS | C# | ASP.NET Core Web API | SQLite | EF Core
+**Technologies:** Next.js | JavaScript | C# | ASP.NET Core Web API | SQLite | EF Core
 
-A recipe-sharing platform where users discover recipes and chefs publish exclusive cooking content.
+A recipe-sharing platform connecting food lovers, chefs, and content creators.
 
-- Recipe publishing, discovery, search and filters.
-- Favourites, reviews and nutrition information.
-- Chef subscriptions and exclusive recipes.
-- Creator dashboards and earnings management.
-- Admin Studio, real-time chat and food stories.
+**Key Features:**
+- Recipe publishing, discovery, search, and favourites.
+- Reviews, chef subscriptions, and exclusive recipes.
+- Creator dashboard and earnings management.
+- Admin tools, real-time chat, and food stories.
 
-<p>
-  <a href="https://github.com/parthikdhimmar/RasoiCraft">
-    <img src="https://img.shields.io/badge/View_Repository-D4AF37?style=for-the-badge&logo=github&logoColor=black" alt="RasoiCraft Repository" />
-  </a>
-</p>
+[View RasoiCraft Repository](https://github.com/parthikdhimmar/RasoiCraft)
 
 ---
 
@@ -202,57 +370,63 @@ A recipe-sharing platform where users discover recipes and chefs publish exclusi
 
 A final-year team project featuring separate User and Seller Android applications connected through a shared Firebase database.
 
-- Product browsing, search, wishlist and shopping cart.
-- Simulated payments and order tracking.
+**Key Features:**
+- Product browsing, wishlist, cart, and order tracking.
+- Simulated payments.
 - Seller dashboard and product management.
 - Order management and seller earnings.
 
 ---
 
-### 📱 Additional Android Applications
+### 📱 Additional Android Projects
 
-- **GameZone:** Offline gaming application with 15+ mini-games.
-- **My Contacts:** Contact management with search and backup features.
-- **CalcMaster:** Calculator, currency converter and unit converter.
-- **SkyCast:** Weather application with forecasts and city search.
+**GameZone** – Offline gaming application with 15+ mini-games.
 
-<br>
+**My Contacts** – Contact management application with search and backup.
 
----
+**CalcMaster** – Calculator, currency converter, and unit converter.
 
-<!-- ============================= -->
-<!--            EDUCATION          -->
-<!-- ============================= -->
-
-<h2 align="center">🎓 Education</h2>
-
-**Bachelor of Computer Applications (BCA)**  
-CASPAS, Chikhli  
-CGPA: 7.08
+**SkyCast** – Weather application with forecasts and city search.
 
 <br>
-
----
+<hr>
 
 <!-- ============================= -->
-<!--          CONNECT WITH ME      -->
+<!--           CONNECT WITH ME     -->
 <!-- ============================= -->
 
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  I'm open to discussing development opportunities, projects and collaborations.
+  Let's connect, collaborate and build something useful.
 </p>
 
 <p align="center">
-  <a href="https://github.com/parthikdhimmar">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/parthikdhimmar" title="GitHub Profile">
+    <img
+      src="https://api.iconify.design/skill-icons/github-dark.svg"
+      width="44"
+      height="44"
+      alt="GitHub"
+    />
   </a>
-  <a href="mailto:parthikdhimmar003@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  &nbsp;&nbsp;
+  <a href="https://parthik-portfolio.vercel.app" title="Portfolio">
+    <img
+      src="https://api.iconify.design/mdi/web.svg?color=%23FFD700"
+      width="44"
+      height="44"
+      alt="Portfolio"
+    />
   </a>
-  <a href="https://parthik-portfolio.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
+  &nbsp;&nbsp;
+  <a href="mailto:parthikdhimmar003@gmail.com" title="Email">
+    <img
+      src="https://api.iconify.design/logos/google-gmail.svg"
+      width="44"
+      height="44"
+      alt="Gmail"
+    />
   </a>
 </p>
 
