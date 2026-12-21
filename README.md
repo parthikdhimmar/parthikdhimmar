@@ -223,7 +223,7 @@
     </tr>
     <tr>
       <td align="center"><strong>Development Tools</strong></td>
-  <td>Visual Studio, VS Code, Antigravity, Postman, Git, GitHub, Android Studio</td>
+  <td>Visual Studio, VS Code, Antigravity, Android Studio</td>
     </tr>
     <tr>
       <td align="center"><strong>Version Control</strong></td>
