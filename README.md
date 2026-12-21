@@ -141,6 +141,8 @@
   &nbsp;
   <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="50" height="50" title="VS Code" alt="VS Code"/>
   &nbsp;
+  <img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg" width="50" height="50" title="Google Antigravity" alt="Google Antigravity"/>
+  &nbsp;
   <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="50" height="50" title="Postman" alt="Postman"/>
   &nbsp;
   <img src="https://skillicons.dev/icons?i=git&theme=dark" width="50" height="50" title="Git" alt="Git"/>
@@ -221,7 +223,7 @@
     </tr>
     <tr>
       <td align="center"><strong>Development Tools</strong></td>
-      <td>Visual Studio, VS Code, Android Studio</td>
+  <td>Visual Studio, VS Code, Antigravity, Postman, Git, GitHub, Android Studio</td>
     </tr>
     <tr>
       <td align="center"><strong>Version Control</strong></td>
