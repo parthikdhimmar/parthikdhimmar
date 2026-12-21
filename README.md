@@ -7,14 +7,14 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
+      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=2F81F7&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
+      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=2F81F7&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
     />
     <img
-      src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
+      src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=2F81F7&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
       alt="Hi, I'm Parthik Dhimmar 👋"
     />
   </picture>
@@ -24,19 +24,18 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFFFFF&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+      srcset="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=24292F&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+      srcset="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
     />
     <img
-      src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=24292F&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+      src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
       alt="Typing Animation"
     />
   </picture>
 </p>
-
 <h3 align="center">
   Junior Software Developer | Frontend & UI | .NET Backend | Android
 </h3>
