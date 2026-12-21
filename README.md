@@ -197,7 +197,7 @@
   <thead>
     <tr>
       <th align="center">Category</th>
-      <th align="left">Technologies</th>
+      <th align="left">Technologies & Skills</th>
     </tr>
   </thead>
   <tbody>
@@ -210,20 +210,24 @@
       <td>ASP.NET Core Web API, REST APIs, CRUD Operations, Entity Framework Core</td>
     </tr>
     <tr>
-      <td align="center"><strong>Frontend Development</strong></td>
-      <td>HTML5, CSS3, JavaScript, React.js, Next.js, Modern UI Web Design</td>
+      <td align="center"><strong>Frontend & UI Development</strong></td>
+      <td>HTML5, CSS3, React.js (Basic), Next.js (Basic), Responsive UI Design</td>
     </tr>
     <tr>
-      <td align="center"><strong>Database Technologies</strong></td>
-      <td>SQL Server, SQLite, Firebase, Supabase (Basic)</td>
+      <td align="center"><strong>Android Development</strong></td>
+      <td>Android Application Development, XML UI Layouts</td>
     </tr>
     <tr>
-      <td align="center"><strong>API Tools</strong></td>
-      <td>Swagger, Postman, OpenAPI</td>
+      <td align="center"><strong>Databases & Storage</strong></td>
+      <td>SQL Server, SQLite, Firebase, Supabase (Basic), Local Storage</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>API Documentation & Testing</strong></td>
+      <td>Swagger, Postman</td>
     </tr>
     <tr>
       <td align="center"><strong>Development Tools</strong></td>
-  <td>Antigravity, VS Code, Visual Studio, Android Studio</td>
+      <td>Google Antigravity, VS Code, Visual Studio, Android Studio</td>
     </tr>
     <tr>
       <td align="center"><strong>Version Control</strong></td>
@@ -239,7 +243,6 @@
     </tr>
   </tbody>
 </table>
-
 <br>
 
 <p align="center">
