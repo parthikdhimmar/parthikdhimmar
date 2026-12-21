@@ -1,12 +1,12 @@
 
 <!-- PROFILE HEADER -->
 
-<p align="center">
+<h1 align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=2800&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I'm+Parthik+Dhimmar+%F0%9F%91%8B"
+    src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=2800&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I'm+Parthik+Dhimmar"
     alt="Hi, I'm Parthik Dhimmar"
   />
-</p>
+</h1>
 
 <p align="center">
   <img
@@ -40,9 +40,14 @@
 
 <!-- TECHNOLOGIES -->
 
-<h2 align="center">🛠️ Technologies & Tools</h2>
+<h2 align="center">
+  🛠️
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=600&height=50&lines=Technologies+%26+Tools" alt="Technologies & Tools"/>
+</h2>
 
-<h3 align="center">Programming & Web Technologies</h3>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Programming+%26+Web+Technologies" alt="Programming & Web Technologies"/>
+</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="50" height="50" title="C#" alt="C#"/>
@@ -62,7 +67,9 @@
   <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="50" height="50" title="Next.js" alt="Next.js"/>
 </p>
 
-<h3 align="center">Databases & API Technologies</h3>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Databases+%26+API+Technologies" alt="Databases & API Technologies"/>
+</h3>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="50" height="50" title="SQL Server" alt="SQL Server"/>
@@ -78,7 +85,9 @@
   <img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" width="50" height="50" title="OpenAPI" alt="OpenAPI"/>
 </p>
 
-<h3 align="center">Development Tools</h3>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Development+Tools" alt="Development Tools"/>
+</h3>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=visualstudio&theme=dark" width="50" height="50" title="Visual Studio" alt="Visual Studio"/>
@@ -94,7 +103,9 @@
   <img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="50" height="50" title="Android Studio" alt="Android Studio"/>
 </p>
 
-<h3 align="center">Deployment Platforms</h3>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Deployment+Platforms" alt="Deployment Platforms"/>
+</h3>
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="50" height="50" title="Vercel" alt="Vercel"/>
@@ -110,7 +121,10 @@
 
 <!-- TECHNICAL SKILLS TABLE -->
 
-<h2 align="center">📚 Technical Skills Overview</h2>
+<h2 align="center">
+  📚
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=650&height=50&lines=Technical+Skills+Overview" alt="Technical Skills Overview"/>
+</h2>
 
 <table align="center">
   <thead>
@@ -172,15 +186,26 @@
 
 <!-- INTERNSHIP EXPERIENCE -->
 
-<h2 align="center">💼 Internship Experience</h2>
+<h2 align="center">
+  💼
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=550&height=50&lines=Internship+Experience" alt="Internship Experience"/>
+</h2>
 
-<h3>Backend Developer Intern (.NET / C#)</h3>
+<h3 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=25&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=700&height=45&lines=Backend+Developer+Intern+%28.NET+%2F+C%23%29" alt="Backend Developer Intern (.NET / C#)"/>
+</h3>
 
-**Technoheaven Consultancy Pvt. Ltd.**
+<p align="center">
+  **Technoheaven Consultancy Pvt. Ltd.**
+</p>
 
-Bilimora, Gujarat, India
+<p align="center">
+  Bilimora, Gujarat, India
+</p>
 
-**June 19, 2026 – November 19, 2026 | 5 Months**
+<p align="center">
+  **June 19, 2026 – November 19, 2026 | 5 Months**
+</p>
 
 - Backend development using C# and ASP.NET Core Web API.
 - REST API development and CRUD operations.
@@ -190,7 +215,10 @@ Bilimora, Gujarat, India
 
 <!-- CONNECT WITH ME -->
 
-<h2 align="center">🤝 Connect With Me</h2>
+<h2 align="center">
+  🤝
+  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Connect+With+Me" alt="Connect With Me"/>
+</h2>
 
 <p align="center">
   Let's connect, collaborate and build something useful.
