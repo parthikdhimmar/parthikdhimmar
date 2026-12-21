@@ -4,10 +4,7 @@
 <h1 align="center">Hi, I'm Parthik Dhimmar 👋</h1>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
-    alt="Typing Animation"
-  />
+<img src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer" alt="Typing Animation"/>
 </p>
 
 <h3 align="center">
