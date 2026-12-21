@@ -1,10 +1,18 @@
 
 <!-- PROFILE HEADER -->
 
-<h1 align="center">Hi, I'm Parthik Dhimmar 👋</h1>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=2800&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I'm+Parthik+Dhimmar+%F0%9F%91%8B"
+    alt="Hi, I'm Parthik Dhimmar"
+  />
+</p>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer" alt="Typing Animation"/>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+    alt="Typing Animation"
+  />
 </p>
 
 <h3 align="center">
@@ -98,7 +106,9 @@
   <b>Vercel</b> &nbsp; • &nbsp; <b>Render</b>
 </p>
 
-<!-- TECHNOLOGY SUMMARY TABLE -->
+<hr>
+
+<!-- TECHNICAL SKILLS TABLE -->
 
 <h2 align="center">📚 Technical Skills Overview</h2>
 
