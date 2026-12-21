@@ -11,10 +11,10 @@
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
+      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
     />
     <img
-      src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
+      src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=FFD700&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
       alt="Hi, I'm Parthik Dhimmar 👋"
     />
   </picture>
@@ -167,10 +167,6 @@
   </picture>
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" width="50" height="50" title="Render" alt="Render"/>
-</p>
-
-<p align="center">
-  <strong>Vercel</strong> &nbsp; • &nbsp; <strong>Render</strong>
 </p>
 
 <hr>
