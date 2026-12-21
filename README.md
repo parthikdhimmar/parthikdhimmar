@@ -93,11 +93,66 @@
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="50" height="50" title="Vercel" alt="Vercel"/>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" width="50" height="50" title="Render" alt="Render"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/railway/FFFFFF" width="50" height="50" title="Railway" alt="Railway"/>
 </p>
+
+<p align="center">
+  <b>Vercel</b> &nbsp; • &nbsp; <b>Render</b>
+</p>
+
+<!-- TECHNOLOGY SUMMARY TABLE -->
+
+<h2 align="center">📚 Technical Skills Overview</h2>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Category</th>
+      <th align="left">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>Programming Languages</b></td>
+      <td>C#, Java, JavaScript</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Backend Development</b></td>
+      <td>ASP.NET Core Web API, REST APIs, CRUD Operations, Entity Framework Core</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Frontend Development</b></td>
+      <td>HTML5, CSS3, JavaScript, React.js, Next.js, Modern UI Web Design</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Database Technologies</b></td>
+      <td>SQL Server, SQLite, Firebase, Supabase (Basic)</td>
+    </tr>
+    <tr>
+      <td align="center"><b>API Tools</b></td>
+      <td>Swagger, Postman, OpenAPI</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Development Tools</b></td>
+      <td>Visual Studio, VS Code, Android Studio</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Version Control</b></td>
+      <td>Git, GitHub</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Deployment Platforms</b></td>
+      <td>Vercel, Render (Basic)</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Other Skills</b></td>
+      <td>MS Excel, AI-Assisted Development</td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=for-the-badge" alt="Entity Framework Core"/>
