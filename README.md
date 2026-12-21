@@ -4,17 +4,38 @@
 <!-- ========================================= -->
 
 <h1 align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar+%F0%9F%91%8B"
-    alt="Hi, I'm Parthik Dhimmar"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar"
+    />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=38&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=850&height=70&lines=Hi%2C+I%27m+Parthik+Dhimmar"
+      alt="Hi, I'm Parthik Dhimmar"
+    />
+  </picture>
+  👋
 </h1>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFD700&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
-    alt="Typing Animation"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=FFFFFF&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=24292F&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+    />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Stardos+Stencil&weight=700&size=28&duration=2800&pause=1200&color=24292F&center=true&vCenter=true&repeat=true&width=850&height=55&lines=Junior+Software+Developer;Frontend+%26+UI+Developer;ASP.NET+Core+Web+API+Developer;Android+Application+Developer"
+      alt="Typing Animation"
+    />
+  </picture>
 </p>
 
 <h3 align="center">
@@ -45,11 +66,20 @@
 <!-- ========================================= -->
 
 <h2 align="center">
-  🛠️ <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Technologies+%26+Tools" alt="Technologies & Tools"/>
+  🛠️
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Technologies+%26+Tools"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Technologies+%26+Tools"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=520&height=50&lines=Technologies+%26+Tools" alt="Technologies & Tools"/>
+  </picture>
 </h2>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Programming+%26+Web+Technologies" alt="Programming & Web Technologies"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Programming+%26+Web+Technologies"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Programming+%26+Web+Technologies"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Programming+%26+Web+Technologies" alt="Programming & Web Technologies"/>
+  </picture>
 </h3>
 
 <p align="center">
@@ -71,7 +101,11 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Databases+%26+API+Technologies" alt="Databases & API Technologies"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Databases+%26+API+Technologies"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Databases+%26+API+Technologies"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=700&height=42&lines=Databases+%26+API+Technologies" alt="Databases & API Technologies"/>
+  </picture>
 </h3>
 
 <p align="center">
@@ -89,7 +123,11 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Development+Tools" alt="Development Tools"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Development+Tools"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Development+Tools"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Development+Tools" alt="Development Tools"/>
+  </picture>
 </h3>
 
 <p align="center">
@@ -107,11 +145,19 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Deployment+Platforms" alt="Deployment Platforms"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Deployment+Platforms"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Deployment+Platforms"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=24&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=500&height=42&lines=Deployment+Platforms" alt="Deployment Platforms"/>
+  </picture>
 </h3>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/vercel/000000" width="50" height="50" title="Vercel" alt="Vercel"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/FFFFFF"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/vercel/000000"/>
+    <img src="https://cdn.simpleicons.org/vercel/000000" width="50" height="50" title="Vercel" alt="Vercel"/>
+  </picture>
   &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/render/46E3B7" width="50" height="50" title="Render" alt="Render"/>
 </p>
@@ -127,7 +173,12 @@
 <!-- ========================================= -->
 
 <h2 align="center">
-  📚 <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=650&height=50&lines=Technical+Skills+Overview" alt="Technical Skills Overview"/>
+  📚
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=650&height=50&lines=Technical+Skills+Overview"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=650&height=50&lines=Technical+Skills+Overview"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=650&height=50&lines=Technical+Skills+Overview" alt="Technical Skills Overview"/>
+  </picture>
 </h2>
 
 <table align="center">
@@ -193,11 +244,20 @@
 <!-- ========================================= -->
 
 <h2 align="center">
-  💼 <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=550&height=50&lines=Internship+Experience" alt="Internship Experience"/>
+  💼
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=550&height=50&lines=Internship+Experience"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=550&height=50&lines=Internship+Experience"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=550&height=50&lines=Internship+Experience" alt="Internship Experience"/>
+  </picture>
 </h2>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=25&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=750&height=45&lines=Backend+Developer+Intern+%28.NET+%2F+C%23%29" alt="Backend Developer Intern (.NET / C#)"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=25&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=750&height=45&lines=Backend+Developer+Intern+%28.NET+%2F+C%23%29"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=25&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=750&height=45&lines=Backend+Developer+Intern+%28.NET+%2F+C%23%29"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=25&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=750&height=45&lines=Backend+Developer+Intern+%28.NET+%2F+C%23%29" alt="Backend Developer Intern (.NET / C#)"/>
+  </picture>
 </h3>
 
 <p align="center">
@@ -209,14 +269,16 @@
 </p>
 
 <p align="center">
-  <strong>June 19, 2026 – November 19, 2026</strong> &nbsp; • &nbsp; 5 Months
+  <strong>June 19, 2026 – November 19, 2026</strong>
+  &nbsp; • &nbsp;
+  5 Months
 </p>
 
-<p align="center">
-  • Backend development using C# and ASP.NET Core Web API.<br/>
-  • REST API development and CRUD operations.<br/>
-  • Database integration and debugging.
-</p>
+<ul>
+  <li>Backend development using C# and ASP.NET Core Web API.</li>
+  <li>REST API development and CRUD operations.</li>
+  <li>Database integration and debugging.</li>
+</ul>
 
 <hr>
 
@@ -225,7 +287,12 @@
 <!-- ========================================= -->
 
 <h2 align="center">
-  🤝 <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=000000&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Connect+With+Me" alt="Connect With Me"/>
+  🤝
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=FFFFFF&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Connect+With+Me"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Connect+With+Me"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Federo&weight=400&size=30&duration=1&pause=999999&color=24292F&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Connect+With+Me" alt="Connect With Me"/>
+  </picture>
 </h2>
 
 <p align="center">
@@ -234,7 +301,11 @@
 
 <p align="center">
   <a href="https://github.com/moon2630" title="GitHub">
-    <img src="https://api.iconify.design/skill-icons/github-dark.svg" width="44" height="44" alt="GitHub"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717"/>
+      <img src="https://cdn.simpleicons.org/github/181717" width="44" height="44" alt="GitHub"/>
+    </picture>
   </a>
   &nbsp;&nbsp;
   <a href="https://parthik-portfolio.vercel.app" title="Portfolio">
