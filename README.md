@@ -124,8 +124,7 @@
   <img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="50" height="50" title="Supabase" alt="Supabase"/>
   &nbsp;
   <img src="https://cdn.simpleicons.org/swagger/85EA2D" width="50" height="50" title="Swagger" alt="Swagger"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" width="50" height="50" title="OpenAPI" alt="OpenAPI"/>
+
 </p>
 
 <h3 align="center">
